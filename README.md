@@ -1,11 +1,6 @@
 <table>
     <tr>
         <td colspan=6>
-            <p align=center><img height="300px" src="./vog.gif" /></p> 
-        </td>
-    </tr>
-    <tr>
-        <td colspan=6>
             <p align=center><img src="https://wakatime.com/badge/user/b72ca6a4-e042-401d-8f2e-b404eaf1c6e5.svg?style=for-the-badge"/></p>
         </td>
     </tr>
@@ -22,10 +17,10 @@
                     <img src="https://wakatime.com/badge/user/b72ca6a4-e042-401d-8f2e-b404eaf1c6e5.svg" alt="Total time coded since Jul 3 2023"/>
                 </a>
                     <img src="https://img.shields.io/badge/Discord-@Viris__-informational?logo=discord&logoColor=white" />
-                <a href="virisongithub.github.io">
+                <a href="https://clement-reniers.fr">
                     <img src="https://img.shields.io/badge/Website-VirisOnGithub-informational?logo=vite&logoColor=white">
                 </a>
-                <a href="https://virisongithub.github.io">
+                <a href="https://linkedin.com/in/clement-reniers">
                     <img src="https://img.shields.io/badge/LinkedIn-VirisOnGithub-informational?logo=linkedin&logoColor=white">
                 </a>
             </p>
@@ -62,6 +57,8 @@
                 <img width=50px height=50px src="./json.svg" />
                 <img width=50px height=50px src="./sql.svg" />
                 <img width=50px height=50px src="./perl.svg" />
+                <img width=50px height=50px src="./rust.svg" />
+                <img width=50px height=50px src="./java.svg" />
             </p>
         </td>
         <td colspan=2>
@@ -71,12 +68,10 @@
                 <img width=50px height=50px src="./ts.svg" />
                 <img width=50px height=50px src="./sass.svg" />
                 <img width=50px height=50px src="./dart.svg" />
-                <img width=50px height=50px src="./java.svg" />
             </p>
         </td>
         <td colspan=2>
             <p align=center>
-                <img width=50px height=50px src="./rust.svg" />
                 <img width=50px height=50px src="./angular.svg" />
                 <img width=50px height=50px src="./csharp.svg" />
             </p>
